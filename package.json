@@ -19,7 +19,8 @@
     "eslint:fix": "eslint --fix",
     "prettier": "prettier . --check --ignore-unknown",
     "prettier:fix": "prettier . --write --ignore-unknown",
-    "tsc": "tsc"
+    "tsc": "tsc",
+    "py": "python3 py/run.py"
   },
   "devDependencies": {
     "bananass": "^0.5.2",
